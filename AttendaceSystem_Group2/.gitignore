@@ -1,0 +1,8 @@
+# Compiled Object files
+*.o
+
+# Executables
+attendance
+
+# Auto-generated binary data files
+data/*.dat
